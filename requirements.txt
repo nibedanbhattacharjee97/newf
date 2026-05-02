@@ -1,7 +1,8 @@
 streamlit
 pandas
-st-gsheets-connection
-gTTS
-googletrans==4.0.0-rc1
+gspread
+google-auth
+deep-translator
+gtts
 Pillow
-xlsxwriter
+openpyxl
